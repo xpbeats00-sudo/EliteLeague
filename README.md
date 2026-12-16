@@ -35,10 +35,12 @@ The players marked **AI** in the lobby are invented bots that fill your local le
 
 | | |
 |:-:|:-:|
-| <img src="media/launcher/hq.png" width="420" alt="HQ"><br>**HQ** | <img src="media/launcher/armoury.png" width="420" alt="Armoury"><br>**Armoury: the game's own weapon data** |
-| <img src="media/launcher/challenges.png" width="420" alt="Challenges"><br>**Challenges with their calling cards** | <img src="media/launcher/create-a-class.png" width="420" alt="Create a Class"><br>**Create a Class planner** |
+| <img src="media/launcher/hq.png" width="420" alt="HQ"><br>**HQ** | <img src="media/launcher/combat-record.png" width="420" alt="Combat Record"><br>**Combat Record** |
+| <img src="media/launcher/recent-matches.png" width="420" alt="Recent Matches"><br>**Recent Matches** | <img src="media/launcher/league.png" width="420" alt="League Play: divisions and ladder"><br>**League Play: divisions and ladder** |
+| <img src="media/launcher/profile.png" width="420" alt="Player Profile"><br>**Player Profile** | <img src="media/launcher/armoury.png" width="420" alt="Armoury: the game's own weapon data"><br>**Armoury: the game's own weapon data** |
+| <img src="media/launcher/challenges.png" width="420" alt="Challenges with their calling cards"><br>**Challenges with their calling cards** | <img src="media/launcher/create-a-class.png" width="420" alt="Create a Class planner"><br>**Create a Class planner** |
 
-*These screenshots come from the app's browser preview, shown on a fresh profile.*
+*Screenshots from the app's browser preview with its demo league (seed 2015): generated numbers, labelled DEMO DATA in the app. Players marked AI are the invented bots.*
 
 ## Status
 
