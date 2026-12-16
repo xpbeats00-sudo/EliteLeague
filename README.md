@@ -8,14 +8,14 @@ The goal is to match the original as closely as possible. The rules come from Tr
 
 ## In the game
 
-Captured from a real session with the mod loaded. Each clip is 5 seconds long.
+Captured from a real session with the mod loaded. Each clip is 5 seconds long; the animated previews are silent, and each one links to an MP4 with the game sound.
 
 | | |
 |:-:|:-:|
-| <img src="media/clips/01-main-menu.webp" width="420" alt="Main menu"><br>**Main menu** | <img src="media/clips/02-league-play.webp" width="420" alt="League Play lobby"><br>**League Play lobby** |
-| <img src="media/clips/03-series-rules.webp" width="420" alt="Series rules"><br>**Series rules: what Champions bans** | <img src="media/clips/04-create-a-class.webp" width="420" alt="Create a Class"><br>**Create a Class with League bans marked** |
-| <img src="media/clips/05-scorestreaks.webp" width="420" alt="Scorestreaks"><br>**Scorestreaks** | <img src="media/clips/06-barracks.webp" width="420" alt="Barracks"><br>**Barracks and player card** |
-| <img src="media/clips/07-search-lobby.webp" width="420" alt="Search lobby"><br>**Search lobby filling up** | <img src="media/clips/08-map-vote.webp" width="420" alt="Map vote"><br>**Next map vote** |
+| <a href="media/video/01-main-menu.mp4"><img src="media/clips/01-main-menu.webp" width="420" alt="Main menu"></a><br>**Main menu**<br>[▶ MP4 with sound](media/video/01-main-menu.mp4) | <a href="media/video/02-league-play.mp4"><img src="media/clips/02-league-play.webp" width="420" alt="League Play lobby"></a><br>**League Play lobby**<br>[▶ MP4 with sound](media/video/02-league-play.mp4) |
+| <a href="media/video/03-series-rules.mp4"><img src="media/clips/03-series-rules.webp" width="420" alt="Series rules"></a><br>**Series rules: what Champions bans**<br>[▶ MP4 with sound](media/video/03-series-rules.mp4) | <a href="media/video/04-create-a-class.mp4"><img src="media/clips/04-create-a-class.webp" width="420" alt="Create a Class"></a><br>**Create a Class with League bans marked**<br>[▶ MP4 with sound](media/video/04-create-a-class.mp4) |
+| <a href="media/video/05-scorestreaks.mp4"><img src="media/clips/05-scorestreaks.webp" width="420" alt="Scorestreaks"></a><br>**Scorestreaks**<br>[▶ MP4 with sound](media/video/05-scorestreaks.mp4) | <a href="media/video/06-barracks.mp4"><img src="media/clips/06-barracks.webp" width="420" alt="Barracks"></a><br>**Barracks and player card**<br>[▶ MP4 with sound](media/video/06-barracks.mp4) |
+| <a href="media/video/07-search-lobby.mp4"><img src="media/clips/07-search-lobby.webp" width="420" alt="Search lobby"></a><br>**Search lobby filling up**<br>[▶ MP4 with sound](media/video/07-search-lobby.mp4) | <a href="media/video/08-map-vote.mp4"><img src="media/clips/08-map-vote.webp" width="420" alt="Map vote"></a><br>**Next map vote**<br>[▶ MP4 with sound](media/video/08-map-vote.mp4) |
 
 The players marked **AI** in the lobby are invented bots that fill your local league. Every bot is always labelled AI, and bots never count on a shared ladder.
 
