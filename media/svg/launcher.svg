@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-label="The Elite companion app modules">
+  <style>
+    .t{font-family:Bahnschrift SemiCondensed,Bahnschrift,'Arial Narrow',Arial,sans-serif}
+    .h{font-weight:700;font-style:italic;fill:#f2efe9}
+    .s{font-size:12px;letter-spacing:2.5px;fill:#f06018}
+    .n{font-size:22px;font-weight:700;font-style:italic;fill:#f2efe9}
+    .p{font-size:14px;fill:#a9a49c}
+    .c{fill:#141414;stroke:#2c2c2c}
+    .num{font-size:13px;fill:#5d5a55;font-weight:700}
+  </style>
+  <rect width="1280" height="520" rx="18" fill="#0b0b0c"/>
+  <g class="t">
+    <text x="48" y="62" class="h" font-size="34">THE COMPANION APP</text>
+    <text x="48" y="90" font-size="15" fill="#b9b4ac">Eleven modules in the layout of Call of Duty Elite, filled only with real data: your matches, your league, and the game's own files.</text>
+    <g transform="translate(48 116)">
+      <g><rect class="c" width="284" height="88" rx="6"/><text x="18" y="28" class="s">CAREER</text><text x="250" y="28" class="num">01</text><text x="18" y="56" class="n">HQ</text><text x="18" y="76" class="p">Your card, season, both series, play.</text></g>
+      <g transform="translate(296 0)"><rect class="c" width="284" height="88" rx="6"/><text x="18" y="28" class="s">CAREER</text><text x="250" y="28" class="num">02</text><text x="18" y="56" class="n">Combat Record</text><text x="18" y="76" class="p">Ratios, trends, modes and maps.</text></g>
+      <g transform="translate(592 0)"><rect class="c" width="284" height="88" rx="6"/><text x="18" y="28" class="s">CAREER</text><text x="250" y="28" class="num">03</text><text x="18" y="56" class="n">Recent Matches</text><text x="18" y="76" class="p">Scoreboards and ladder effect.</text></g>
+      <g transform="translate(888 0)"><rect class="c" width="296" height="88" rx="6"/><text x="18" y="28" class="s">CAREER</text><text x="262" y="28" class="num">04</text><text x="18" y="56" class="n">Create a Class</text><text x="18" y="76" class="p">Pick 10 planner, League bans checked.</text></g>
+      <g transform="translate(0 100)"><rect class="c" width="284" height="88" rx="6"/><text x="18" y="28" class="s">IMPROVE</text><text x="250" y="28" class="num">05</text><text x="18" y="56" class="n">Armoury</text><text x="18" y="76" class="p">Damage over range, time to kill.</text></g>
+      <g transform="translate(296 100)"><rect class="c" width="284" height="88" rx="6"/><text x="18" y="28" class="s">COMPETE</text><text x="250" y="28" class="num">06</text><text x="18" y="56" class="n">Challenges</text><text x="18" y="76" class="p">837 tiers, calling cards, progress.</text></g>
+      <g transform="translate(592 100)"><rect class="c" width="284" height="88" rx="6"/><text x="18" y="28" class="s">CONNECT</text><text x="250" y="28" class="num">07</text><text x="18" y="56" class="n">Clan HQ</text><text x="18" y="76" class="p">Your clan and the AI clans.</text></g>
+      <g transform="translate(888 100)"><rect class="c" width="296" height="88" rx="6"/><text x="18" y="28" class="s">COMPETE</text><text x="262" y="28" class="num">08</text><text x="18" y="56" class="n">League Play</text><text x="18" y="76" class="p">Divisions, ladders, season.</text></g>
+      <g transform="translate(0 200)"><rect class="c" width="284" height="88" rx="6"/><text x="18" y="28" class="s">CAREER</text><text x="250" y="28" class="num">09</text><text x="18" y="56" class="n">Player Profile</text><text x="18" y="76" class="p">You and everyone you have played.</text></g>
+      <g transform="translate(296 200)"><rect class="c" width="284" height="88" rx="6"/><text x="18" y="28" class="s">ELITE TV</text><text x="250" y="28" class="num">10</text><text x="18" y="56" class="n">Elite TV</text><text x="18" y="76" class="p">Your clips, mode and weapon guides.</text></g>
+      <g transform="translate(592 200)"><rect class="c" width="284" height="88" rx="6"/><text x="18" y="28" class="s">SETTINGS</text><text x="250" y="28" class="num">11</text><text x="18" y="56" class="n">Settings</text><text x="18" y="76" class="p">Paths, interface, backup and restore.</text></g>
+      <g transform="translate(888 200)"><rect width="296" height="88" rx="6" fill="#1a120c" stroke="#f06018" stroke-opacity=".7"/><text x="18" y="34" class="s">BUILT WITH</text><text x="18" y="62" class="n" font-size="19">Tauri 2 · Rust · plain JS</text><text x="18" y="80" class="p">No frameworks, no npm packages.</text></g>
+    </g>
+    <text x="48" y="448" font-size="14" fill="#8a867f">Where a number cannot be known (for example weapon accuracy, which the servers do not log), the app says so instead of guessing.</text>
+    <rect x="48" y="470" width="0" height="3" fill="#f06018"><animate attributeName="width" values="0;1184;1184" keyTimes="0;.6;1" dur="5s" repeatCount="indefinite"/></rect>
+  </g>
+</svg>

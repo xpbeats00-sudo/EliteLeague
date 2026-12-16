@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-label="Champions and Moshpit series">
+  <style>
+    .t{font-family:Bahnschrift SemiCondensed,Bahnschrift,'Arial Narrow',Arial,sans-serif}
+    .h{font-weight:700;font-style:italic;fill:#f2efe9}
+    .k{font-size:12px;letter-spacing:2.5px}
+    .p{font-size:15px;fill:#b9b4ac}
+    .m{font-size:17px;font-weight:700;fill:#f2efe9}
+    .chip{fill:none;stroke:#3a3a3a}
+  </style>
+  <rect width="1280" height="560" rx="18" fill="#0b0b0c"/>
+  <g class="t">
+    <text x="48" y="62" class="h" font-size="34">TWO SERIES</text>
+    <text x="48" y="90" class="p">Rules exactly as Treyarch's final League Play config files define them (recovered playlists_mp.info / leagues.info).</text>
+
+    <g transform="translate(48 120)">
+      <rect width="580" height="400" rx="8" fill="#141414" stroke="#2c2c2c"/><rect width="580" height="5" fill="#f06018"/>
+      <text x="26" y="52" class="h" font-size="40">CHAMPIONS</text>
+      <text x="28" y="80" class="k" fill="#f06018">4v4  ·  SOLO AND TEAM RANK  ·  5 PLACEMENT MATCHES</text>
+      <text x="28" y="124" class="m">Capture the Flag</text><text x="210" y="124" class="p">Raid, Slums, Standoff</text>
+      <text x="28" y="152" class="m">Hardpoint</text><text x="210" y="152" class="p">Raid, Slums, Standoff, Yemen</text>
+      <text x="28" y="180" class="m">Search &amp; Destroy</text><text x="210" y="180" class="p">Express, Meltdown, Raid, Standoff</text>
+      <text x="28" y="226" class="k" fill="#d0483c">NOT ALLOWED</text>
+      <text x="28" y="254" class="p"><tspan fill="#8a867f">Scorestreaks </tspan>UAV, Counter-UAV, Care Package, Orbital VSAT,</text>
+      <text x="28" y="276" class="p">Guardian, Hunter Killer</text>
+      <text x="28" y="304" class="p"><tspan fill="#8a867f">Perks </tspan>Ghost, Hardline</text>
+      <text x="28" y="332" class="p"><tspan fill="#8a867f">Equipment </tspan>Bouncing Betty, C4, Claymore, Tactical Insertion, Shock Charge</text>
+      <text x="28" y="360" class="p"><tspan fill="#8a867f">Weapons </tspan>FAL OSW, RPG, SMAW   <tspan fill="#8a867f">Attachments </tspan>Grenade Launcher, Dual Wield</text>
+    </g>
+
+    <g transform="translate(652 120)">
+      <rect width="580" height="400" rx="8" fill="#141414" stroke="#2c2c2c"/><rect width="580" height="5" fill="#5aa9d6"/>
+      <text x="26" y="52" class="h" font-size="40">MOSHPIT</text>
+      <text x="28" y="80" class="k" fill="#5aa9d6">6v6  ·  SOLO RANK  ·  5 PLACEMENT MATCHES</text>
+      <text x="28" y="124" class="p">A mix of objective modes that use standard rules,</text>
+      <text x="28" y="146" class="p">on every map in the rotation:</text>
+      <g transform="translate(28 176)">
+        <rect width="162" height="40" rx="4" class="chip"/><text x="81" y="26" text-anchor="middle" class="m">Kill Confirmed</text>
+        <rect x="172" width="172" height="40" rx="4" class="chip"/><text x="258" y="26" text-anchor="middle" class="m">Capture the Flag</text>
+        <rect x="354" width="150" height="40" rx="4" class="chip"/><text x="429" y="26" text-anchor="middle" class="m">Domination</text>
+        <rect y="52" width="162" height="40" rx="4" class="chip"/><text x="81" y="78" text-anchor="middle" class="m">Hardpoint</text>
+        <rect x="172" y="52" width="172" height="40" rx="4" class="chip"/><text x="258" y="78" text-anchor="middle" class="m">Search &amp; Destroy</text>
+      </g>
+      <text x="28" y="330" class="p">Every mode weighted equally. Standard loadouts:</text>
+      <text x="28" y="352" class="p">no League bans in this series.</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="600" viewBox="0 0 1280 600" role="img" aria-label="How EliteLeague works">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f06018"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5aa9d6"/></marker>
+  </defs>
+  <style>
+    .t{font-family:Bahnschrift SemiCondensed,Bahnschrift,'Arial Narrow',Arial,sans-serif}
+    .h{font-size:22px;font-weight:700;font-style:italic;fill:#f2efe9;letter-spacing:.5px}
+    .k{font-size:12px;letter-spacing:2.5px;fill:#f06018}
+    .p{font-size:15px;fill:#b9b4ac}
+    .box{fill:#141414;stroke:#2c2c2c}
+    .flow{stroke:#f06018;stroke-width:2.5;fill:none;marker-end:url(#a);stroke-dasharray:8 6}
+    .flow2{stroke:#5aa9d6;stroke-width:2;fill:none;marker-end:url(#b);stroke-dasharray:4 5}
+  </style>
+  <rect width="1280" height="600" rx="18" fill="#0b0b0c"/>
+  <g class="t">
+    <text x="48" y="62" class="h" font-size="34">HOW IT FITS TOGETHER</text>
+    <text x="48" y="90" class="p">Original Treyarch config files drive the rules; every match feeds a local ranking engine; the companion app shows it Elite-style.</text>
+
+    <g transform="translate(48 130)"><rect class="box" width="270" height="170" rx="6"/><rect width="270" height="4" fill="#f06018"/>
+      <text x="20" y="36" class="k">IN THE GAME</text><text x="20" y="66" class="h">Game mod</text>
+      <text x="20" y="94" class="p">mp_leagueplay on Plutonium T6:</text><text x="20" y="116" class="p">League Play menus, search lobby,</text><text x="20" y="138" class="p">series rules, Barracks, AAR.</text></g>
+
+    <g transform="translate(366 130)"><rect class="box" width="270" height="170" rx="6"/><rect width="270" height="4" fill="#f06018"/>
+      <text x="20" y="36" class="k">DEDICATED SERVER</text><text x="20" y="66" class="h">Series rulesets</text>
+      <text x="20" y="94" class="p">Generated from the recovered</text><text x="20" y="116" class="p">playlists_mp.info and leagues.info:</text><text x="20" y="138" class="p">modes, maps, bans, timers.</text></g>
+
+    <g transform="translate(684 130)"><rect class="box" width="270" height="170" rx="6"/><rect width="270" height="4" fill="#f06018"/>
+      <text x="20" y="36" class="k">MATCH FEED</text><text x="20" y="66" class="h">Server log lines</text>
+      <text x="20" y="94" class="p">Each finished match writes</text><text x="20" y="116" class="p">LPR;3 lines: players, score,</text><text x="20" y="138" class="p">kills, deaths, assists, length.</text></g>
+
+    <g transform="translate(1002 130)"><rect class="box" width="230" height="170" rx="6"/><rect width="230" height="4" fill="#f06018"/>
+      <text x="20" y="36" class="k">LEAGUE-CORE (RUST)</text><text x="20" y="66" class="h">Ranking engine</text>
+      <text x="20" y="94" class="p">Placement, divisions,</text><text x="20" y="116" class="p">subdivisions, ladder points,</text><text x="20" y="138" class="p">bonus pool, seasons.</text></g>
+
+    <path class="flow" d="M318 215 H362"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1s" repeatCount="indefinite"/></path>
+    <path class="flow" d="M636 215 H680"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1s" repeatCount="indefinite"/></path>
+    <path class="flow" d="M954 215 H998"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1s" repeatCount="indefinite"/></path>
+
+    <g transform="translate(684 370)"><rect width="548" height="190" rx="6" fill="#1a120c" stroke="#f06018" stroke-opacity=".7"/>
+      <text x="22" y="38" class="k">ON YOUR PC</text><text x="22" y="72" class="h" font-size="28">Elite companion app</text>
+      <text x="22" y="102" class="p">Tauri 2 desktop app in the style of Call of Duty Elite: HQ, Combat Record,</text>
+      <text x="22" y="124" class="p">Recent Matches, Create a Class, Armoury, Challenges, Clan HQ, League Play,</text>
+      <text x="22" y="146" class="p">Player Profile, Elite TV, Settings. Numbers come from your matches and</text>
+      <text x="22" y="168" class="p">the game's own data files, never made up.</text></g>
+    <path class="flow" d="M1117 300 V366"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1s" repeatCount="indefinite"/></path>
+
+    <g transform="translate(48 370)"><rect class="box" width="270" height="190" rx="6"/><rect width="270" height="4" fill="#5aa9d6"/>
+      <text x="20" y="36" class="k" fill="#5aa9d6" style="fill:#5aa9d6">BOT ROSTER</text><text x="20" y="66" class="h">AI players &amp; clans</text>
+      <text x="20" y="94" class="p">Invented names, always marked AI.</text><text x="20" y="116" class="p">They fill lobbies and count in the</text><text x="20" y="138" class="p">local single-player league only;</text><text x="20" y="160" class="p">a shared ladder stays human-only.</text></g>
+    <path class="flow2" d="M183 366 V304"/>
+
+    <g transform="translate(366 370)"><rect class="box" width="270" height="190" rx="6"/><rect width="270" height="4" fill="#5aa9d6"/>
+      <text x="20" y="36" class="k" style="fill:#5aa9d6">READ-ONLY REPORT</text><text x="20" y="66" class="h">Challenge progress</text>
+      <text x="20" y="94" class="p">The mod asks the game's own</text><text x="20" y="116" class="p">challenge functions and logs the</text><text x="20" y="138" class="p">answers; the app reads them.</text><text x="20" y="160" class="p">Stats files are never touched.</text></g>
+    <path class="flow2" d="M200 300 C 240 340, 420 330, 470 366"/>
+    <path class="flow2" d="M636 465 H680"/>
+  </g>
+</svg>
